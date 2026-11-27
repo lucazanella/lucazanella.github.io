@@ -1,9 +1,9 @@
 {
   "basics": {
     "name": "Luca Zanella",
-    "label": "PhD Student",
+    "label": "AI Engineer",
     "image": "",
-    "email": "luca[dot]zanella-3[at]unitn[dot]it",
+    "email": "luca[dot]zanella1995[at]gmail[dot]com",
     "phone": "",
     "url": "https://lucazanella.github.io/",
     "summary": "",
@@ -24,10 +24,20 @@
   },
   "work": [
     {
+      "name": "Focoos AI",
+      "position": "AI Engineer",
+      "location": "Turin, Italy",
+      "url": "https://focoos.ai/",
+      "startDate": "2026-10-01",
+      "summary": "Building benchmarks, training datasets, and LMMs for video anomaly understanding."
+    },
+    {
       "name": "Google Zurich",
       "position": "Student Researcher",
       "location": "Zurich, Switzerland",
-      "startDate": "2025-08-18"
+      "startDate": "2025-08-18",
+      "endDate": "2026-04",
+      "summary": "Developed a training-free, codec-guided method that removes redundant frames at decoding time to cut Video LMM latency."
     },
     {
       "name": "University of Trento",
@@ -65,17 +75,19 @@
       "endDate": "2018-07-31",
       "summary": "Developed a client-server system for centralized data quality monitoring of electronic health records, integrating data from distributed databases using Spring Framework and PostgreSQL."
     }
-
   ],
   "education": [
     {
       "institution": "University of Trento, Trento, Italy",
       "location": "Trento, Italy",
       "url": "https://www.unitn.it/",
-      "area": "Machine Learning",
-      "studyType": "PhD Student",
+      "area": "Computer Science",
+      "studyType": "PhD",
       "startDate": "2022-11-01",
-      "endDate": "Current"
+      "endDate": "2026-04-17",
+      "courses": [
+        "Thesis: Language-Guided Video Understanding with Foundation Models"
+      ]
     },
     {
       "institution": "University of Trento, Trento, Italy",
@@ -97,6 +109,13 @@
     }
   ],
   "awards": [
+    {
+      "title": "Top Reviewer",
+      "date": "2026",
+      "awarder": "Conference on Neural Information Processing Systems (NeurIPS)",
+      "url": "https://neurips.cc/Conferences/2026",
+      "summary": ""
+    },
     {
       "title": "Outstanding Reviewer",
       "date": "2025",
@@ -120,6 +139,20 @@
     }
   ],
   "publications": [
+    {
+      "name": "Hierarchical Step Decomposition for Training-free Online Video Step Grounding",
+      "publisher": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+      "releaseDate": "2027",
+      "url": "https://zhoulong0.github.io/hsd/",
+      "summary": ""
+    },
+    {
+      "name": "Training-free Online Video Step Grounding",
+      "publisher": "Advances in Neural Information Processing Systems",
+      "releaseDate": "2025",
+      "url": "https://lucazanella.github.io/baglm/",
+      "summary": ""
+    },
     {
       "name": "Can Text-to-Video Generation help Video-Language Alignment?",
       "publisher": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
