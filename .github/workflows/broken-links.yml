@@ -41,6 +41,12 @@ on:
 jobs:
   link-checker:
     runs-on: ubuntu-latest
+    # lychee-action v1.9.0 never forwards its `token` input to the binary
+    # (entrypoint.sh reads INPUT_TOKEN, the action passes INPUT_GITHUB_TOKEN),
+    # so lychee queries github.com anonymously and gets rate-limited with 503s.
+    # lychee reads GITHUB_TOKEN from the environment directly.
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
