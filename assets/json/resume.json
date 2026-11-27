@@ -85,9 +85,7 @@
       "studyType": "PhD",
       "startDate": "2022-11-01",
       "endDate": "2026-04-17",
-      "courses": [
-        "Thesis: Language-Guided Video Understanding with Foundation Models"
-      ]
+      "courses": ["Thesis: Language-Guided Video Understanding with Foundation Models"]
     },
     {
       "institution": "University of Trento, Trento, Italy",
