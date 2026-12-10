@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I have joined [Focoos AI](https://focoos.ai) in Turin as an AI Engineer, working on benchmarks, training datasets, and LMMs for video anomaly understanding!
+I have joined [Focoos AI](https://focoos.ai) in Turin as an AI Engineer, working on video anomaly understanding!

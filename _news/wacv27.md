@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper ["Hierarchical Step Decomposition for Training-free Online Video Step Grounding"](https://zhoulong0.github.io/hsd/) is accepted to [**WACV 2027**](https://wacv.thecvf.com/)!
+Our paper ["Hierarchical Step Decomposition for Training-free Online Video Step Grounding"](https://zhoulong0.github.io/hsd/), led by [Long Zhou](https://zhoulong0.github.io/), is accepted to [**WACV 2027**](https://wacv.thecvf.com/)!
